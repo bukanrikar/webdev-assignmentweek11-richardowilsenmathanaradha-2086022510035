@@ -10,8 +10,7 @@
 </head>
 <body class="font-sans antialiased bg-neutral-200">
 <div x-data="{ mobileSidebarOpen: false }">
-    <div class="mx-auto flex min-h-screen w-full min-w-[320px] flex-col lg:ps-64">
-        
+    <div class="mx-auto flex min-h-screen w-full min-w-[320px] flex-col lg:ps-64">     
         <nav class="fixed start-0 top-0 bottom-0 z-50 flex h-full w-full -translate-x-full flex-col border-neutral-600 bg-white transition-transform duration-300 ease-out lg:w-64 lg:translate-x-0 lg:border-r-2" x-bind:class="{ 'translate-x-0': mobileSidebarOpen }">
             <div class="flex h-16 items-center justify-between border-b border-neutral-600 px-5">
                 <a href="/" class="flex items-center gap-2 text-lg font-bold text-neutral-800">
@@ -19,6 +18,7 @@
                 </a>
                 <button type="button" x-on:click="mobileSidebarOpen = false" class="text-2xl font-bold text-neutral-800 lg:hidden">&times;</button>
             </div>
+            
             <div class="flex-1 overflow-y-auto py-4">
                 <nav class="space-y-0">
                     <a href="/" @class(['block border-y px-5 py-3 font-semibold', 'border-neutral-600 bg-neutral-300' => request()->is('/'), 'border-transparent hover:border-neutral-600 hover:bg-neutral-200' => !request()->is('/')])>home</a>
