@@ -1,19 +1,14 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Models\Profile;
-use App\Models\Skill;
-use App\Models\Experience;
+use App\Models\Post;
 
 Route::view('/', 'home');
+Route::view('/about', 'about');
 Route::view('/projects', 'projects');
-Route::view('/blog', 'blog');
 Route::view('/contact', 'contact');
 
-Route::get('/about', function () {
-    $profile = Profile::first();
-    $skills = Skill::all();
-    $experiences = Experience::all();
-    
-    return view('about', compact('profile', 'skills', 'experiences'));
+Route::get('/blog', function () {
+    $posts = Post::latest()->take(10)->get();
+    return view('blog', compact('posts'));
 });
