@@ -11,11 +11,17 @@ return new class extends Migration
      */
     public function up(): void
     {
-    Schema::create('posts', function (Blueprint $table) {
-        $table->id();
-        $table->string('title');
-        $table->text('body');
-        $table->timestamps();
+    Schema::create('posts', function (Blueprint $table) 
+    {
+    $table->id();
+    $table->string('title');
+    $table->foreignId('author_id')->constrained(
+        table: 'users',
+        indexName: 'posts_author_id'
+    );
+    $table->string('slug'); 
+    $table->text('body');
+    $table->timestamps();
     });
 }
     /**

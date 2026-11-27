@@ -10,7 +10,7 @@
     <div class="border-b border-neutral-200">
         <div class="mx-auto w-full max-w-7xl p-6 lg:p-10">
             <h1 class="mb-2 text-4xl font-bold text-black">blog</h1>
-            <p class="text-neutral-700">menampilkan 10 data dummy dari factory.</p>
+            <p class="text-neutral-700">menampilkan 100 data dummy dari factory.</p>
         </div>
     </div>
     
