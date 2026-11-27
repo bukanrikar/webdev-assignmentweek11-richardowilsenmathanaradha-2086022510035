@@ -1,1 +1,1 @@
-<img src="public/img/9.jpeg" alt="istri bersangkutan" width="100%">
+<img src="public/img/10.jpeg" alt="istri bersangkutan" width="100%">
